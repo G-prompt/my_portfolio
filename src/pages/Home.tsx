@@ -47,6 +47,90 @@ const projects = [
         description: 'A student-first campus marketplace for buying and selling essentials with local pickup.',
         url: 'https://campusmart-sigma.vercel.app',
     },
+    {
+        number: '07',
+        name: 'RSU Campus Map',
+        category: 'Education / Navigation',
+        description: 'An interactive campus map with building information, navigation guidance, event highlights, and course markers.',
+        url: 'https://rsu-campus-map-five.vercel.app',
+    },
+    {
+        number: '08',
+        name: 'ORDO',
+        category: 'Education / AI',
+        description: 'A student success ecosystem connecting learning, practical projects, skills, portfolios, opportunities, and employers.',
+        url: 'https://github.com/G-prompt/Ordo-New',
+    },
+    {
+        number: '09',
+        name: 'Cybersecurity Journey',
+        category: 'Security / Research',
+        description: 'Networking labs and passive intelligence investigations documented as structured technical coursework.',
+        url: 'https://github.com/G-prompt/My-Cybersecurity-Journey',
+    },
+    {
+        number: '10',
+        name: 'Deplogram',
+        category: 'Legal / Startup advisory',
+        description: 'Serving as legal adviser and supporting the startup with legal, compliance, risk, and business-alignment guidance.',
+        url: 'https://deplogram.app',
+    },
+    {
+        number: '11',
+        name: 'Online Complaint & Incident Reporting',
+        category: 'Backend / Public services',
+        description: 'A role-based API for secure incident reporting, ownership-aware access, and administrator review workflows.',
+        url: 'https://github.com/G-prompt/backend-tutorial-/tree/main/online-complaint-reporting',
+    },
+    {
+        number: '12',
+        name: 'Authentication API',
+        category: 'Backend / Identity',
+        description: 'A signup and login service with PostgreSQL storage, password hashing, and JWT authentication.',
+        url: 'https://github.com/G-prompt/backend-tutorial-',
+    },
+    {
+        number: '13',
+        name: 'Student Record API',
+        category: 'Backend / Education',
+        description: 'REST endpoints for creating, viewing, updating, and deleting student records.',
+        url: 'https://github.com/G-prompt/student-record-api/tree/main/student-record-api',
+    },
+    {
+        number: '14',
+        name: 'To-do REST API',
+        category: 'Backend / Productivity',
+        description: 'Three small Express API implementations exploring task CRUD, validation, completion, and filtering.',
+        url: 'https://github.com/G-prompt/student-record-api/tree/main/todo-api-simple',
+    },
+    {
+        number: '15',
+        name: 'Python at Work',
+        category: 'Learning / Python',
+        description: 'Runnable beginner Python lessons and course materials, ending with a CSV order-summary capstone.',
+        url: 'https://github.com/G-prompt/Python-Tutorial',
+    },
+    {
+        number: '16',
+        name: 'Android 8x8 Block Game AI Bot',
+        category: 'AI / Prototype',
+        description: 'An in-progress computer-vision automation prototype for reading and planning moves in an Android puzzle game.',
+        url: 'https://github.com/G-prompt/Playoff-game-bot',
+    },
+    {
+        number: '17',
+        name: 'My First HTML Site',
+        category: 'Learning / Web fundamentals',
+        description: 'An early HTML project preserved as part of the complete project archive.',
+        url: 'https://github.com/G-prompt/My_first_repo',
+    },
+    {
+        number: '18',
+        name: 'Vercel Project Transfer',
+        category: 'Tools / Hosted fork',
+        description: 'A hosted fork of a utility for moving Vercel projects or domains between teams.',
+        url: 'https://vercel-transfer-gift.vercel.app',
+    },
 ];
 
 const skillGroups = [
@@ -95,7 +179,7 @@ const Home: React.FC = () => (
 
             <section className="work-section" aria-labelledby="work-title">
                 <div className="section-heading">
-                    <div><p className="section-kicker">Selected work / 2024—26</p><h2 id="work-title">Ideas, made useful.</h2></div>
+                    <div><p className="section-kicker">Projects / 2024—26</p><h2 id="work-title">Ideas, made useful.</h2></div>
                     <Link to="/projects" className="section-link">All projects <span aria-hidden="true">↗</span></Link>
                 </div>
                 <div className="work-list">
@@ -108,7 +192,7 @@ const Home: React.FC = () => (
                         </motion.a>
                     ))}
                 </div>
-                <p className="work-note">Currently shipping across education, fintech, creator tooling, and community-first experiences.</p>
+                <p className="work-note">Product work, APIs, learning tools, and prototypes across education, fintech, creator tools, security, and community.</p>
             </section>
 
             <section className="capabilities-section" aria-labelledby="capabilities-title">

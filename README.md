@@ -8,7 +8,7 @@ A modern, interactive web development portfolio built with React and TypeScript.
 - **Java Loading Animation**: Terminal-style loading screen before portfolio displays
 - **Animated Background**: Java code visualization on home page
 - **Multi-page SPA**: Home, About, Skills, Projects, and Contact pages
-- **Project Carousel**: 6-project showcase with live links
+- **Projects Showcase**: 18-project showcase with live sites and source repositories
 - **Skills Display**: 12 technical skills with logos
 - **AI Assistant**: Interactive chatbot for visitor guidance
 - **Contact Form**: Email integration with Express backend
@@ -106,7 +106,7 @@ portfolio/
 ¦   ¦   +-- About.css
 ¦   ¦   +-- Skills.tsx              # 12 technical skills
 ¦   ¦   +-- Skills.css
-¦   ¦   +-- Projects.tsx            # 6-project carousel
+¦   ¦   +-- Projects.tsx            # 18-project showcase
 ¦   ¦   +-- Projects.css
 ¦   ¦   +-- Contact.tsx             # Email contact form
 ¦   ¦   +-- Contact.css
@@ -149,7 +149,7 @@ portfolio/
 - Icon logos from react-icons
 
 #### Projects
-- Carousel with 6 projects (Elitetraders, Vuyar, Excel In School, Virally, Omni, Sentrix)
+- Showcase with 18 projects across education, fintech, commerce, community, security, legal advisory, backend engineering, and AI prototypes
 - Live/Coming Soon badges
 - Previous/Next navigation
 

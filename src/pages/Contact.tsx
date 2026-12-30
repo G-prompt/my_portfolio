@@ -5,6 +5,12 @@ import './Contact.css';
 
 const contactEmail = 'goodluckelisha21@gmail.com';
 
+export const buildMailtoUrl = (name: string, email: string, message: string) => {
+    const subject = `Portfolio inquiry from ${name}`;
+    const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+    return `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+};
+
 const Contact: React.FC = () => {
     const [form, setForm] = useState({ name: '', email: '', message: '' });
     const [status, setStatus] = useState('');
@@ -15,9 +21,7 @@ const Contact: React.FC = () => {
 
     const sendEmail = (e: React.FormEvent) => {
         e.preventDefault();
-        const subject = `Portfolio inquiry from ${form.name}`;
-        const body = `Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`;
-        window.location.href = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        window.location.href = buildMailtoUrl(form.name, form.email, form.message);
         setStatus(`Your email app should open with this message. If it does not, email ${contactEmail} directly.`);
     };
 
